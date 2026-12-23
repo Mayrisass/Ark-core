@@ -28,7 +28,7 @@
         "@arkecosystem/core-state": "3.14.0",
         "@arkecosystem/core-transactions": "3.14.0",
         "@arkecosystem/crypto": "3.14.0",
-        "joi": "17.13.8",
+        "joi": "17.13.9",
         "xstate": "4.38.3"
     },
     "engines": {
