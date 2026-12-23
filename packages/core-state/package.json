@@ -26,8 +26,8 @@
         "@arkecosystem/core-kernel": "3.14.0",
         "@arkecosystem/core-transactions": "3.14.0",
         "@arkecosystem/crypto": "3.14.0",
-        "immutable": "5.0.0-beta.5",
-        "joi": "17.13.8"
+        "immutable": "5.1.8",
+        "joi": "17.13.9"
     },
     "engines": {
         "node": "^24.22.3"
